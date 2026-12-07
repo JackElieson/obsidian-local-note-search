@@ -1,7 +1,7 @@
 {
   "id": "local-note-search",
   "name": "Local Note Search",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "minAppVersion": "1.15.0",
   "description": "Search your notes by meaning, see related notes and ask questions about them, using models that run in your own Ollama. Note text is sent only to the Ollama address you set.",
   "author": "Jack Elieson",
