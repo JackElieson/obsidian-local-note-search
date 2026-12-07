@@ -1,0 +1,5 @@
+# Made by the tests on every run
+test-vault/
+dev/.run/
+dev/shots/
+__pycache__/
